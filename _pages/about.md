@@ -17,10 +17,7 @@ I'm research scientist in Meteorology. Since December 2025, I'm [SMASH](https://
 
 In my PhD (2020-2024), I studied the assimilation of cloud-affected satellite visible and infrared observations to improve convective-scale numerical weather prediction (i.e. small-scale storms). 
 
-Selected talks:
-- 06/2026: MLDADS workshop (Hamburg, Germany)
-- 06/2024: Ambiguity and nonlinearity in the assimilation of visible and infrared observations. ISDA seminar series (online), [see the recording](https://www.youtube.com/watch?v=qM19Z6JMqsw&pp=ygUMbHVrYXMga3VnbGVy)
-
+Learn more about my latest research [on this page] or through [LinkedIn].
 See my latest [publications](https://lkugler.github.io/publications).
 See my [CV](https://lkugler.github.io/cv), [PhD thesis](https://lkugler.github.io/dissertation), [MSc thesis](https://lkugler.github.io/mthesis), and [BSc thesis](https://lkugler.github.io/bthesis).
 
@@ -28,4 +25,4 @@ See my [CV](https://lkugler.github.io/cv), [PhD thesis](https://lkugler.github.i
 #### Disclaimer
 Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or European Research Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.
 
-Last edit: 15 July 2026
+Last edit: 14 December 2026
