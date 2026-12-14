@@ -1,5 +1,5 @@
 ---
-title: 'Assimilation of visible and ifnrared satellite observations'
+title: 'Assimilation of visible and infrared satellite observations'
 date: 2024-07-15
 permalink: /posts/2024/isda-online/
 tags:
