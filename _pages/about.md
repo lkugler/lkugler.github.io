@@ -17,7 +17,8 @@ I'm research scientist in Meteorology. Since December 2025, I'm [SMASH](https://
 
 In my PhD (2020-2024), I studied the assimilation of cloud-affected satellite visible and infrared observations to improve convective-scale numerical weather prediction (i.e. small-scale storms). 
 
-Learn more about my latest research [on this page] or through [LinkedIn].
+Learn more about my latest research [on this page](https://lkugler.github.io/research) or through [LinkedIn](www.linkedin.com/in/lukas-kugler-a66ab9145
+).
 See my latest [publications](https://lkugler.github.io/publications).
 See my [CV](https://lkugler.github.io/cv), [PhD thesis](https://lkugler.github.io/dissertation), [MSc thesis](https://lkugler.github.io/mthesis), and [BSc thesis](https://lkugler.github.io/bthesis).
 
